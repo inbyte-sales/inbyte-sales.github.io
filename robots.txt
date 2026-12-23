@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inbyte-sales.github.io/inbyte-product-guide/sitemap.xml
